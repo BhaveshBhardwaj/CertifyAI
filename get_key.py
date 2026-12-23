@@ -1,3 +1,5 @@
+"""Print a new value for SECRET_KEY."""
+
 from cryptography.fernet import Fernet
-key = Fernet.generate_key()
-print(key.decode())
+
+print(Fernet.generate_key().decode())

@@ -1,0 +1,6 @@
+commit_id,author,message
+demo-0001,Demo Author,Set up the repository and branch rules [IMPLEMENTS: 001]
+demo-0002,Demo Author,"Require review on main [IMPLEMENTS: 001, 003]"
+demo-0003,Demo Author,Alarm when a sensor stops responding [IMPLEMENTS: 004]
+demo-0004,Demo Author,Reject doses above the limit [IMPLEMENTS: 005]
+demo-0005,Demo Author,Low battery alarm [IMPLEMENTS: 006]

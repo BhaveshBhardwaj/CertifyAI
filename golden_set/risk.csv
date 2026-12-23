@@ -1,2 +1,5 @@
 risk_id,description,mitigated_by_req
 R-001,Uncontrolled code changes,001
+R-002,Sensor failure goes unnoticed,004
+R-003,Overdose,005
+R-004,Device powers off during treatment,006

@@ -1,3 +1,6 @@
 test_id,test_name,verifies_req,status
 T-001,Test_Git_Workflow,001,PASS
 T-002,Test_Docs_Exist,002,FAIL
+T-003,Test_Review_Required,003,PASS
+T-004,Test_Sensor_Timeout_Alarm,004,PASS
+T-005,Test_Dose_Limit,005,PASS
